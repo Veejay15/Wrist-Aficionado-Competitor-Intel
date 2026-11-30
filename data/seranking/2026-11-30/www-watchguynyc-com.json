@@ -1,0 +1,2300 @@
+{
+  "fetchedAt": "2026-11-30T21:52:35.672Z",
+  "competitorId": "www-watchguynyc-com",
+  "domain": "https://www.watchguynyc.com/",
+  "topKeywords": [
+    {
+      "block_type": null,
+      "block_position": 21,
+      "keyword": "rolex for women",
+      "position": 21,
+      "prev_pos": 21,
+      "volume": 74000,
+      "cpc": 1.13,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/rolex/ladies",
+      "difficulty": 61,
+      "total_sites": null,
+      "traffic": 738,
+      "traffic_percent": 1.88,
+      "price": 833.94,
+      "serp_features": [
+        "reviews",
+        "video",
+        "people_also_ask",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 20,
+      "keyword": "rolex watch women",
+      "position": 20,
+      "prev_pos": 20,
+      "volume": 74000,
+      "cpc": 1.33,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/rolex/ladies",
+      "difficulty": 71,
+      "total_sites": null,
+      "traffic": 624,
+      "traffic_percent": 1.59,
+      "price": 829.92,
+      "serp_features": [
+        "reviews",
+        "video",
+        "people_also_ask",
+        "images",
+        "bads",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 23,
+      "keyword": "rolex women watch",
+      "position": 23,
+      "prev_pos": 23,
+      "volume": 40500,
+      "cpc": 1.72,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/rolex/ladies",
+      "difficulty": 69,
+      "total_sites": null,
+      "traffic": 623,
+      "traffic_percent": 1.58,
+      "price": 1071.56,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 24,
+      "keyword": "rolex day date",
+      "position": 24,
+      "prev_pos": 24,
+      "volume": 47500,
+      "cpc": 1.13,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/rolex-day-date-36mm",
+      "difficulty": 84,
+      "total_sites": null,
+      "traffic": 620,
+      "traffic_percent": 1.58,
+      "price": 700.6,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 5,
+      "keyword": "watch store near me",
+      "position": 4,
+      "prev_pos": 4,
+      "volume": 40500,
+      "cpc": 0.82,
+      "competition": 0.96,
+      "url": "https://www.watchguynyc.com/pages/stores",
+      "difficulty": 61,
+      "total_sites": null,
+      "traffic": 610,
+      "traffic_percent": 1.55,
+      "price": 500.2,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "C"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 22,
+      "keyword": "rolex datejust",
+      "position": 22,
+      "prev_pos": 22,
+      "volume": 60500,
+      "cpc": 1.13,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/rolex-datejust-41mm",
+      "difficulty": 82,
+      "total_sites": null,
+      "traffic": 530,
+      "traffic_percent": 1.35,
+      "price": 598.9,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "bads",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 22,
+      "keyword": "women's rolex",
+      "position": 22,
+      "prev_pos": 22,
+      "volume": 47500,
+      "cpc": 1.13,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/rolex/ladies",
+      "difficulty": 67,
+      "total_sites": null,
+      "traffic": 432,
+      "traffic_percent": 1.1,
+      "price": 488.16,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "bads",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 26,
+      "keyword": "womens rolex",
+      "position": 25,
+      "prev_pos": 25,
+      "volume": 74000,
+      "cpc": 1.13,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/rolex/ladies",
+      "difficulty": 69,
+      "total_sites": null,
+      "traffic": 370,
+      "traffic_percent": 0.94,
+      "price": 418.1,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "find_results_on",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 9,
+      "keyword": "rolex near me",
+      "position": 9,
+      "prev_pos": 9,
+      "volume": 40500,
+      "cpc": 0.77,
+      "competition": 0.49,
+      "url": "https://www.watchguynyc.com/",
+      "difficulty": 61,
+      "total_sites": null,
+      "traffic": 357,
+      "traffic_percent": 0.91,
+      "price": 274.89,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "C"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 15,
+      "keyword": "guy watch",
+      "position": 14,
+      "prev_pos": 14,
+      "volume": 74000,
+      "cpc": 0.43,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/watch",
+      "difficulty": 91,
+      "total_sites": null,
+      "traffic": 324,
+      "traffic_percent": 0.82,
+      "price": 139.32,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "images",
+        "digital_complaints",
+        "related_searches"
+      ],
+      "intents": [
+        "I",
+        "N"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 4,
+      "keyword": "breitling",
+      "position": 4,
+      "prev_pos": 4,
+      "volume": 74000,
+      "cpc": 0.37,
+      "competition": 0.91,
+      "url": "https://www.watchguynyc.com/collections/breitling",
+      "difficulty": 88,
+      "total_sites": null,
+      "traffic": 314,
+      "traffic_percent": 0.8,
+      "price": 116.18,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "sitelinks",
+        "video",
+        "images",
+        "knowledge_graph",
+        "twitter",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "N"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 23,
+      "keyword": "rolex yacht-master",
+      "position": 23,
+      "prev_pos": 23,
+      "volume": 14800,
+      "cpc": 1.13,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/rolex-yacht-master",
+      "difficulty": 82,
+      "total_sites": null,
+      "traffic": 238,
+      "traffic_percent": 0.61,
+      "price": 268.94,
+      "serp_features": [
+        "reviews",
+        "video",
+        "related_searches",
+        "places_sites_products"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 2,
+      "keyword": "pink rolex",
+      "position": 2,
+      "prev_pos": 2,
+      "volume": 8000,
+      "cpc": 1.13,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/rolex/color-pink",
+      "difficulty": 57,
+      "total_sites": null,
+      "traffic": 230,
+      "traffic_percent": 0.59,
+      "price": 259.9,
+      "serp_features": [
+        "reviews",
+        "sitelinks",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I",
+        "N"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 23,
+      "keyword": "rolex for sale",
+      "position": 23,
+      "prev_pos": 23,
+      "volume": 20100,
+      "cpc": 0.17,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/rolex",
+      "difficulty": 62,
+      "total_sites": null,
+      "traffic": 218,
+      "traffic_percent": 0.55,
+      "price": 37.06,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "T"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 10,
+      "keyword": "watch store",
+      "position": 9,
+      "prev_pos": 9,
+      "volume": 33100,
+      "cpc": 0.6,
+      "competition": 0.59,
+      "url": "https://www.watchguynyc.com/",
+      "difficulty": 55,
+      "total_sites": null,
+      "traffic": 208,
+      "traffic_percent": 0.53,
+      "price": 124.8,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "C"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 18,
+      "keyword": "rolex lady",
+      "position": 17,
+      "prev_pos": 17,
+      "volume": 40500,
+      "cpc": 1.13,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/rolex/ladies",
+      "difficulty": 70,
+      "total_sites": null,
+      "traffic": 183,
+      "traffic_percent": 0.47,
+      "price": 206.79,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "images",
+        "find_results_on",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "C"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 1,
+      "keyword": "used luxury watches",
+      "position": 1,
+      "prev_pos": 1,
+      "volume": 1300,
+      "cpc": 0.25,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/certified-pre-owned-watches",
+      "difficulty": 58,
+      "total_sites": null,
+      "traffic": 175,
+      "traffic_percent": 0.45,
+      "price": 43.75,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 16,
+      "keyword": "diamond watch",
+      "position": 16,
+      "prev_pos": 16,
+      "volume": 6600,
+      "cpc": 0.7,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/diamond-watches",
+      "difficulty": 52,
+      "total_sites": null,
+      "traffic": 173,
+      "traffic_percent": 0.44,
+      "price": 121.1,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "digital_complaints",
+        "related_searches"
+      ],
+      "intents": [
+        "I",
+        "N"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 21,
+      "keyword": "jaeger lecoultre",
+      "position": 20,
+      "prev_pos": 20,
+      "volume": 40500,
+      "cpc": 0.08,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/vendors?q=jaeger-lecoultre",
+      "difficulty": 86,
+      "total_sites": null,
+      "traffic": 156,
+      "traffic_percent": 0.4,
+      "price": 12.48,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "people_also_ask",
+        "images",
+        "knowledge_graph",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "C"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 24,
+      "keyword": "watch with diamonds",
+      "position": 24,
+      "prev_pos": 24,
+      "volume": 12100,
+      "cpc": 0.7,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/diamond-watches",
+      "difficulty": 66,
+      "total_sites": null,
+      "traffic": 156,
+      "traffic_percent": 0.4,
+      "price": 109.2,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 26,
+      "keyword": "yacht master",
+      "position": 26,
+      "prev_pos": 26,
+      "volume": 10800,
+      "cpc": 1.13,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/rolex-yacht-master",
+      "difficulty": 77,
+      "total_sites": null,
+      "traffic": 144,
+      "traffic_percent": 0.37,
+      "price": 162.72,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 25,
+      "keyword": "watch store near me",
+      "position": 24,
+      "prev_pos": 24,
+      "volume": 40500,
+      "cpc": 0.82,
+      "competition": 0.96,
+      "url": "https://www.watchguynyc.com/",
+      "difficulty": 61,
+      "total_sites": null,
+      "traffic": 141,
+      "traffic_percent": 0.36,
+      "price": 115.62,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "C"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 15,
+      "keyword": "presidential rolex",
+      "position": 15,
+      "prev_pos": 15,
+      "volume": 27800,
+      "cpc": 1.13,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/rolex-day-date",
+      "difficulty": 64,
+      "total_sites": null,
+      "traffic": 139,
+      "traffic_percent": 0.35,
+      "price": 157.07,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "sge",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 16,
+      "keyword": "rolex ladies",
+      "position": 15,
+      "prev_pos": 15,
+      "volume": 27100,
+      "cpc": 1.33,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/rolex/ladies",
+      "difficulty": 67,
+      "total_sites": null,
+      "traffic": 138,
+      "traffic_percent": 0.35,
+      "price": 183.54,
+      "serp_features": [
+        "reviews",
+        "video",
+        "people_also_ask",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 2,
+      "keyword": "watch guy",
+      "position": 2,
+      "prev_pos": 2,
+      "volume": 3200,
+      "cpc": 0.28,
+      "competition": 0.99,
+      "url": "https://www.watchguynyc.com/",
+      "difficulty": 59,
+      "total_sites": null,
+      "traffic": 127,
+      "traffic_percent": 0.32,
+      "price": 35.56,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "images",
+        "knowledge_graph",
+        "twitter",
+        "sge",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "C"
+      ]
+    },
+    {
+      "block_type": "sge",
+      "block_position": 1,
+      "keyword": "watch guy",
+      "position": 1,
+      "prev_pos": 1,
+      "volume": 3200,
+      "cpc": 0.28,
+      "competition": 0.99,
+      "url": "https://www.watchguynyc.com/",
+      "difficulty": 59,
+      "total_sites": null,
+      "traffic": 126,
+      "traffic_percent": 0.32,
+      "price": 35.28,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "images",
+        "knowledge_graph",
+        "twitter",
+        "sge",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "C"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 15,
+      "keyword": "rolex datejust 36mm",
+      "position": 15,
+      "prev_pos": 15,
+      "volume": 8100,
+      "cpc": 0.24,
+      "competition": 0.95,
+      "url": "https://www.watchguynyc.com/collections/rolex-datejust-36mm",
+      "difficulty": 53,
+      "total_sites": null,
+      "traffic": 124,
+      "traffic_percent": 0.32,
+      "price": 29.76,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 10,
+      "keyword": "watch near me",
+      "position": 9,
+      "prev_pos": 9,
+      "volume": 14800,
+      "cpc": 0.45,
+      "competition": 0.94,
+      "url": "https://www.watchguynyc.com/",
+      "difficulty": 65,
+      "total_sites": null,
+      "traffic": 124,
+      "traffic_percent": 0.32,
+      "price": 55.8,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "C"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 12,
+      "keyword": "watches near me",
+      "position": 10,
+      "prev_pos": 10,
+      "volume": 22400,
+      "cpc": 0.45,
+      "competition": 0.99,
+      "url": "https://www.watchguynyc.com/",
+      "difficulty": 59,
+      "total_sites": null,
+      "traffic": 121,
+      "traffic_percent": 0.31,
+      "price": 54.45,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "people_also_ask",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "C"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 3,
+      "keyword": "rolex pink",
+      "position": 3,
+      "prev_pos": 3,
+      "volume": 3200,
+      "cpc": 1.13,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/rolex/color-pink",
+      "difficulty": 55,
+      "total_sites": null,
+      "traffic": 117,
+      "traffic_percent": 0.3,
+      "price": 132.21,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 13,
+      "keyword": "oyster perpetual rolex",
+      "position": 13,
+      "prev_pos": 13,
+      "volume": 8000,
+      "cpc": 1.13,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/rolex-oyster-perpetual",
+      "difficulty": 62,
+      "total_sites": null,
+      "traffic": 113,
+      "traffic_percent": 0.29,
+      "price": 127.69,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 23,
+      "keyword": "rolex sky dweller",
+      "position": 22,
+      "prev_pos": 22,
+      "volume": 22400,
+      "cpc": 1.13,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/unworn/rolex-sky-dweller",
+      "difficulty": 79,
+      "total_sites": null,
+      "traffic": 109,
+      "traffic_percent": 0.28,
+      "price": 123.17,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "images",
+        "knowledge_graph",
+        "related_searches",
+        "places_sites_products"
+      ],
+      "intents": [
+        "L",
+        "C"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 26,
+      "keyword": "rolex submariner black",
+      "position": 26,
+      "prev_pos": 26,
+      "volume": 8000,
+      "cpc": 0.27,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/rolex-black-pvd",
+      "difficulty": 48,
+      "total_sites": null,
+      "traffic": 109,
+      "traffic_percent": 0.28,
+      "price": 29.43,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 13,
+      "keyword": "rolex authorized dealer",
+      "position": 13,
+      "prev_pos": 13,
+      "volume": 8000,
+      "cpc": 1.48,
+      "competition": 0.48,
+      "url": "https://www.watchguynyc.com/",
+      "difficulty": 58,
+      "total_sites": null,
+      "traffic": 105,
+      "traffic_percent": 0.27,
+      "price": 155.4,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "people_also_ask",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "T"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 28,
+      "keyword": "audemars piguet royal oak",
+      "position": 28,
+      "prev_pos": 28,
+      "volume": 9900,
+      "cpc": 0.64,
+      "competition": 0.98,
+      "url": "https://www.watchguynyc.com/collections/audemars-piguet-royal-oak-39mm",
+      "difficulty": 64,
+      "total_sites": null,
+      "traffic": 102,
+      "traffic_percent": 0.26,
+      "price": 65.28,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "twitter",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 1,
+      "keyword": "black milgauss rolex",
+      "position": 1,
+      "prev_pos": 1,
+      "volume": 590,
+      "cpc": 0.37,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/products/custom-rolex-black-pvd-milgauss-black-dial-domed-bezel-green-crystal-black-boc-coating-oyster-bracelet-unisex-watch-116400gv-new-york",
+      "difficulty": 8,
+      "total_sites": null,
+      "traffic": 102,
+      "traffic_percent": 0.26,
+      "price": 37.74,
+      "serp_features": [
+        "reviews",
+        "video",
+        "people_also_ask",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 2,
+      "keyword": "blue face rolex",
+      "position": 2,
+      "prev_pos": 2,
+      "volume": 1600,
+      "cpc": 1.74,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/rolex/color-ice-blue",
+      "difficulty": 48,
+      "total_sites": null,
+      "traffic": 102,
+      "traffic_percent": 0.26,
+      "price": 177.48,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": "gmb",
+      "block_position": 69,
+      "keyword": "watchguys",
+      "position": 67,
+      "prev_pos": 67,
+      "volume": 990,
+      "cpc": 0.31,
+      "competition": 0.96,
+      "url": "https://www.watchguynyc.com/",
+      "difficulty": 13,
+      "total_sites": null,
+      "traffic": 100,
+      "traffic_percent": 0.25,
+      "price": 31,
+      "serp_features": [
+        "reviews",
+        "sitelinks",
+        "video",
+        "people_also_ask",
+        "images",
+        "twitter",
+        "gmb",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "N"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 10,
+      "keyword": "used rolex for sale",
+      "position": 10,
+      "prev_pos": 10,
+      "volume": 10800,
+      "cpc": 0.13,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/certified-pre-owned-watches/rolex",
+      "difficulty": 64,
+      "total_sites": null,
+      "traffic": 99,
+      "traffic_percent": 0.25,
+      "price": 12.87,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "T"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 2,
+      "keyword": "pre-owned watches",
+      "position": 2,
+      "prev_pos": 2,
+      "volume": 1500,
+      "cpc": 0.24,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/certified-pre-owned-watches",
+      "difficulty": 55,
+      "total_sites": null,
+      "traffic": 98,
+      "traffic_percent": 0.25,
+      "price": 23.52,
+      "serp_features": [
+        "reviews",
+        "video",
+        "knowledge_graph",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 9,
+      "keyword": "rolex rose gold",
+      "position": 9,
+      "prev_pos": 9,
+      "volume": 8100,
+      "cpc": 1.13,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/rose-gold-two-tone-bracelet-material/rolex",
+      "difficulty": 58,
+      "total_sites": null,
+      "traffic": 97,
+      "traffic_percent": 0.25,
+      "price": 109.61,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 1,
+      "keyword": "second hand watches",
+      "position": 1,
+      "prev_pos": 1,
+      "volume": 720,
+      "cpc": 0.17,
+      "competition": 0.88,
+      "url": "https://www.watchguynyc.com/collections/certified-pre-owned-watches",
+      "difficulty": 25,
+      "total_sites": null,
+      "traffic": 97,
+      "traffic_percent": 0.25,
+      "price": 16.49,
+      "serp_features": [
+        "reviews",
+        "video",
+        "people_also_ask",
+        "images",
+        "knowledge_graph",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 18,
+      "keyword": "green rolex",
+      "position": 18,
+      "prev_pos": 18,
+      "volume": 6600,
+      "cpc": 1.71,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/rolex/color-olive-green",
+      "difficulty": 53,
+      "total_sites": null,
+      "traffic": 96,
+      "traffic_percent": 0.24,
+      "price": 164.16,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 23,
+      "keyword": "rolex green",
+      "position": 23,
+      "prev_pos": 23,
+      "volume": 9900,
+      "cpc": 1.71,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/rolex/color-olive-green",
+      "difficulty": 49,
+      "total_sites": null,
+      "traffic": 96,
+      "traffic_percent": 0.24,
+      "price": 164.16,
+      "serp_features": [
+        "reviews",
+        "video",
+        "people_also_ask",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 26,
+      "keyword": "womens rolex watch",
+      "position": 25,
+      "prev_pos": 25,
+      "volume": 22400,
+      "cpc": 1.13,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/rolex/ladies",
+      "difficulty": 74,
+      "total_sites": null,
+      "traffic": 96,
+      "traffic_percent": 0.24,
+      "price": 108.48,
+      "serp_features": [
+        "reviews",
+        "video",
+        "people_also_ask",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 11,
+      "keyword": "rose gold rolex",
+      "position": 11,
+      "prev_pos": 11,
+      "volume": 9900,
+      "cpc": 1.13,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/rose-gold-two-tone-bracelet-material/rolex",
+      "difficulty": 56,
+      "total_sites": null,
+      "traffic": 96,
+      "traffic_percent": 0.24,
+      "price": 108.48,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 18,
+      "keyword": "rolex datejust 41",
+      "position": 18,
+      "prev_pos": 18,
+      "volume": 14800,
+      "cpc": 0.72,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/rolex-datejust-41mm/color-black",
+      "difficulty": 69,
+      "total_sites": null,
+      "traffic": 94,
+      "traffic_percent": 0.24,
+      "price": 67.68,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "knowledge_graph",
+        "related_searches",
+        "places_sites_products"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 20,
+      "keyword": "panerai watch",
+      "position": 20,
+      "prev_pos": 20,
+      "volume": 33100,
+      "cpc": 0.26,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/panerai",
+      "difficulty": 75,
+      "total_sites": null,
+      "traffic": 93,
+      "traffic_percent": 0.24,
+      "price": 24.18,
+      "serp_features": [
+        "reviews",
+        "sitelinks",
+        "video",
+        "people_also_ask",
+        "images",
+        "knowledge_graph",
+        "related_searches"
+      ],
+      "intents": [
+        "I",
+        "N"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 1,
+      "keyword": "diamond watch bezels",
+      "position": 1,
+      "prev_pos": 1,
+      "volume": 590,
+      "cpc": 0.53,
+      "competition": 1,
+      "url": "https://www.watchguynyc.com/collections/custom-diamonds-bezels",
+      "difficulty": 7,
+      "total_sites": null,
+      "traffic": 93,
+      "traffic_percent": 0.24,
+      "price": 49.29,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "C"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 6,
+      "keyword": "rolex dealer near me",
+      "position": 6,
+      "prev_pos": 6,
+      "volume": 5400,
+      "cpc": 1.37,
+      "competition": 0.95,
+      "url": "https://www.watchguynyc.com/collections/rolex",
+      "difficulty": 53,
+      "total_sites": null,
+      "traffic": 93,
+      "traffic_percent": 0.24,
+      "price": 127.41,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "T"
+      ]
+    }
+  ],
+  "backlinksSummary": {
+    "target": "watchguynyc.com",
+    "backlinks": 97787,
+    "refdomains": 2749,
+    "subnets": 1128,
+    "ips": 2043,
+    "nofollow_backlinks": 538,
+    "dofollow_backlinks": 97249,
+    "edu_backlinks": 682,
+    "gov_backlinks": 0,
+    "inlink_rank": 11,
+    "domain_inlink_rank": 51,
+    "from_home_page_backlinks": 2,
+    "dofollow_from_home_page_backlinks": 2,
+    "text_backlinks": 1675,
+    "dofollow_refdomains": 2666,
+    "from_home_page_refdomains": 1,
+    "edu_refdomains": 15,
+    "gov_refdomains": 0,
+    "anchors": 48478,
+    "dofollow_anchors": 48194,
+    "pages_with_backlinks": 9420,
+    "top_anchors_by_backlinks": [
+      {
+        "anchor": "",
+        "backlinks": 607
+      }
+    ],
+    "top_anchors_by_refdomains": [
+      {
+        "anchor": "Get Higher Rankings with Expert SEO Backlinks watchguynyc.com",
+        "refdomains": 217
+      },
+      {
+        "anchor": "Audemars Piguet Royal Oak Rose Gold 15454OR.GG.1259OR.03 WatchGuyNYC",
+        "refdomains": 65
+      },
+      {
+        "anchor": "Audemars Piguet Royal Oak Blue Dial 26331OR.OO.D315CR.01 WatchGuyNYC",
+        "refdomains": 60
+      },
+      {
+        "anchor": "10 000 to 100 000 tagged",
+        "refdomains": 58
+      },
+      {
+        "anchor": "",
+        "refdomains": 56
+      },
+      {
+        "anchor": "watchguynyc.com",
+        "refdomains": 51
+      },
+      {
+        "anchor": "Audemars Piguet Custom Diamonds Watch 15400STOO1220ST01 WatchGuyNYC",
+        "refdomains": 41
+      },
+      {
+        "anchor": "Audemars Piguet Royal Oak Ladies 18K White Gold Diamond Watch",
+        "refdomains": 38
+      },
+      {
+        "anchor": "Audemars Piguet Royal Oak Chronograph Blue Diamond Baguette",
+        "refdomains": 38
+      },
+      {
+        "anchor": "ROLEX Pearlmaster 39 Diamond Pave Dial Pearlmaster Bracelet White",
+        "refdomains": 37
+      }
+    ],
+    "top_pages_by_backlinks": [
+      {
+        "url": "http://www.watchguynyc.com/cdn/shop/products/WatchGuyNYC_AN004_Audemars_Piguet_Royal_Oak_Self_Winding_41mm_Pink_Gold_Watch_5400OR.OO.1220OR.02_0_cb23246f-c7fc-465a-9dd2-a1eeea361caa_430x.jpg",
+        "backlinks": 909
+      },
+      {
+        "url": "https://www.watchguynyc.com/cdn/shop/products/WatchGuyNYC_APO72_Audemars_Piguet_Royal_Oak_41mm_Blue_Dial_Automatic_Two_Tone_Midsize_Watch_26517SR.OO.1220SR.01_1024x1024.jpg",
+        "backlinks": 879
+      },
+      {
+        "url": "https://www.watchguynyc.com/cdn/shop/products/AP0416_Audemars_Piguet_26420TI.OO.A027CA.01_1024x1024.jpg",
+        "backlinks": 853
+      },
+      {
+        "url": "https://www.watchguynyc.com/cdn/shop/products/AP0139_1024x1024.jpg",
+        "backlinks": 788
+      },
+      {
+        "url": "https://www.watchguynyc.com/cdn/shop/products/WatchGuyNYC_AN021_Audemars_Piguet_Royal_Oak_Rose_Gold_Blue_Dial_Blue_Leather_Strap_26331OROOD315CR01_3_1024x1024.jpg",
+        "backlinks": 708
+      },
+      {
+        "url": "https://www.watchguynyc.com/cdn/shop/files/AP0513_AudemarsPiguetRoyalOakwhitegoldWatch15469BC.ZZ.1260BC.01_1024x1024.jpg",
+        "backlinks": 706
+      },
+      {
+        "url": "https://www.watchguynyc.com/cdn/shop/files/AP0527_AudemarsPiguetRoyalOakwhitegoldWatch15551BC.ZZ.1356BC.01_1024x1024.jpg",
+        "backlinks": 644
+      },
+      {
+        "url": "https://www.watchguynyc.com/cdn/shop/products/AP0332_26530PT.OO.1220PT.01_Audemars_Piguet_1024x1024.jpg",
+        "backlinks": 627
+      },
+      {
+        "url": "https://www.watchguynyc.com/cdn/shop/products/WatchGuyNYC_APLW009_Audemars_Piguet_15454OR-GG-1259OR-03_1024x1024.jpg",
+        "backlinks": 616
+      },
+      {
+        "url": "https://www.watchguynyc.com/cdn/shop/products/WatchGuyNYC_APO14_Audemars_Piguet_Royal_Oak_Lady_33_MM_Silver-toned_Dial_Diamond_Yellow_Gold_Ladies_67651BA.ZZ.1261BA.01_1024x1024.jpg",
+        "backlinks": 613
+      }
+    ],
+    "top_pages_by_refdomains": [
+      {
+        "url": "https://watchguynyc.com/",
+        "refdomains": 294
+      },
+      {
+        "url": "https://www.watchguynyc.com/cdn/shop/products/AP0416_Audemars_Piguet_26420TI.OO.A027CA.01_1024x1024.jpg",
+        "refdomains": 269
+      },
+      {
+        "url": "http://www.watchguynyc.com/cdn/shop/products/WatchGuyNYC_AN004_Audemars_Piguet_Royal_Oak_Self_Winding_41mm_Pink_Gold_Watch_5400OR.OO.1220OR.02_0_cb23246f-c7fc-465a-9dd2-a1eeea361caa_430x.jpg",
+        "refdomains": 265
+      },
+      {
+        "url": "https://www.watchguynyc.com/cdn/shop/products/WatchGuyNYC_CM002_Custom_Audemars_Piguet_41mm_Diamonds_Steel_Me_s_Watch_15400ST.OO.1220ST.01_1_d69d27f1-86b1-445b-bf53-8e890dd5c9ab_300x.jpg",
+        "refdomains": 237
+      },
+      {
+        "url": "https://www.watchguynyc.com/cdn/shop/products/AP0332_26530PT.OO.1220PT.01_Audemars_Piguet_1024x1024.jpg",
+        "refdomains": 230
+      },
+      {
+        "url": "https://www.watchguynyc.com/cdn/shop/products/AP0139_1024x1024.jpg",
+        "refdomains": 221
+      },
+      {
+        "url": "https://www.watchguynyc.com/cdn/shop/products/WatchGuyNYC_CM002_Custom_Audemars_Piguet_41mm_Diamonds_Steel_Me_s_Watch_15400ST.OO.1220ST.01_1_1024x1024.jpg",
+        "refdomains": 221
+      },
+      {
+        "url": "https://www.watchguynyc.com/cdn/shop/products/WatchGuyNYC_AN021_Audemars_Piguet_Royal_Oak_Rose_Gold_Blue_Dial_Blue_Leather_Strap_26331OROOD315CR01_3_1024x1024.jpg",
+        "refdomains": 218
+      },
+      {
+        "url": "https://www.watchguynyc.com/cdn/shop/files/AP0513_AudemarsPiguetRoyalOakwhitegoldWatch15469BC.ZZ.1260BC.01_1024x1024.jpg",
+        "refdomains": 215
+      },
+      {
+        "url": "https://www.watchguynyc.com/cdn/shop/products/CM034_Custom-Diamond-Rolex-Datejust-41mm-Mens-Watch_126300_300x.jpg",
+        "refdomains": 212
+      }
+    ],
+    "top_tlds": [
+      {
+        "tld": "com",
+        "count": 1186
+      },
+      {
+        "tld": "org",
+        "count": 92
+      },
+      {
+        "tld": "com.br",
+        "count": 73
+      },
+      {
+        "tld": "net",
+        "count": 67
+      },
+      {
+        "tld": "space",
+        "count": 58
+      },
+      {
+        "tld": "shop",
+        "count": 51
+      },
+      {
+        "tld": "website",
+        "count": 38
+      },
+      {
+        "tld": "co.uk",
+        "count": 36
+      },
+      {
+        "tld": "online",
+        "count": 35
+      },
+      {
+        "tld": "in",
+        "count": 32
+      }
+    ],
+    "top_countries": [
+      {
+        "country": "us",
+        "count": 1456
+      },
+      {
+        "country": "de",
+        "count": 151
+      },
+      {
+        "country": "co",
+        "count": 107
+      },
+      {
+        "country": "fr",
+        "count": 77
+      },
+      {
+        "country": "gb",
+        "count": 62
+      },
+      {
+        "country": "ir",
+        "count": 40
+      },
+      {
+        "country": "fi",
+        "count": 38
+      },
+      {
+        "country": "ua",
+        "count": 38
+      },
+      {
+        "country": "ca",
+        "count": 35
+      },
+      {
+        "country": "nl",
+        "count": 30
+      }
+    ]
+  },
+  "newBacklinks": [
+    {
+      "new_lost_date": "2026-11-29",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/certified-pre-owned-watches/rolex-sky-dweller",
+      "url_to": "https://www.watchguynyc.com/collections/certified-pre-owned-watches/rolex-sky-dweller",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-29"
+    },
+    {
+      "new_lost_date": "2026-11-29",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/yellow-gold-bracelet-material/watchguynyc",
+      "url_to": "https://www.watchguynyc.com/collections/yellow-gold-bracelet-material/watchguynyc",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-29"
+    },
+    {
+      "new_lost_date": "2026-11-29",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/products/a-lange-sohne-1815-chronograph-402-026-watch",
+      "url_to": "https://www.watchguynyc.com/products/a-lange-sohne-1815-chronograph-402-026-watch",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-29"
+    },
+    {
+      "new_lost_date": "2026-11-29",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/products/chopard-la-strada-diamond-ladies-watch-416867-1001",
+      "url_to": "https://www.watchguynyc.com/products/chopard-la-strada-diamond-ladies-watch-416867-1001",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-29"
+    },
+    {
+      "new_lost_date": "2026-11-29",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/yellow-gold-bracelet-material/rolex-sky-dweller",
+      "url_to": "https://www.watchguynyc.com/collections/yellow-gold-bracelet-material/rolex-sky-dweller",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-29"
+    },
+    {
+      "new_lost_date": "2026-11-28",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/products/iwc-portofino-automatic-37mm-mens-watch-iw458105",
+      "url_to": "https://www.watchguynyc.com/products/iwc-portofino-automatic-37mm-mens-watch-iw458105",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "new_lost_date": "2026-11-28",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/products/iwc-pilot-chronogragh-41-blue-dial-watch-iw388101",
+      "url_to": "https://www.watchguynyc.com/products/iwc-pilot-chronogragh-41-blue-dial-watch-iw388101",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "new_lost_date": "2026-11-28",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/products/iwc-pilot-blue-chronogragh-petite-prince-iw377714",
+      "url_to": "https://www.watchguynyc.com/products/iwc-pilot-blue-chronogragh-petite-prince-iw377714",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "new_lost_date": "2026-11-28",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/certified-pre-owned-watches/rolex-gmt-master-ii",
+      "url_to": "https://www.watchguynyc.com/collections/certified-pre-owned-watches/rolex-gmt-master-ii",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "new_lost_date": "2026-11-28",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/new-arrivals/patek-philippe-grand-complications",
+      "url_to": "https://www.watchguynyc.com/collections/new-arrivals/patek-philippe-grand-complications",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "new_lost_date": "2026-11-27",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/a-lange-sohne/a-lange-sohne-lange-31",
+      "url_to": "https://www.watchguynyc.com/collections/a-lange-sohne/a-lange-sohne-lange-31",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-27"
+    },
+    {
+      "new_lost_date": "2026-11-26",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/watch/patek-philippe-complications",
+      "url_to": "https://www.watchguynyc.com/collections/watch/patek-philippe-complications",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-26"
+    },
+    {
+      "new_lost_date": "2026-11-26",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/jaeger-lecoultre/watch?page=3",
+      "url_to": "https://www.watchguynyc.com/collections/jaeger-lecoultre/watch?page=3",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-26"
+    },
+    {
+      "new_lost_date": "2026-11-26",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/color-rose-gold/color-yellow",
+      "url_to": "https://www.watchguynyc.com/collections/color-rose-gold/color-yellow",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-26"
+    },
+    {
+      "new_lost_date": "2026-11-26",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/products/cartier-tank-must-large-strap-wsta0041",
+      "url_to": "https://www.watchguynyc.com/products/cartier-tank-must-large-strap-wsta0041",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-26"
+    },
+    {
+      "new_lost_date": "2026-11-26",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/watch/oyster-perpetual-41mm",
+      "url_to": "https://www.watchguynyc.com/collections/watch/oyster-perpetual-41mm",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-26"
+    },
+    {
+      "new_lost_date": "2026-11-26",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/products/chanel-j12-graffiti-ladies-watch-h5239",
+      "url_to": "https://www.watchguynyc.com/products/chanel-j12-graffiti-ladies-watch-h5239",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-26"
+    },
+    {
+      "new_lost_date": "2026-11-26",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/rolex/white-gold-bracelet-material",
+      "url_to": "https://www.watchguynyc.com/collections/rolex/white-gold-bracelet-material",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-26"
+    },
+    {
+      "new_lost_date": "2026-11-26",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/unworn/certified-pre-owned-watches",
+      "url_to": "https://www.watchguynyc.com/collections/unworn/certified-pre-owned-watches",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-26"
+    },
+    {
+      "new_lost_date": "2026-11-25",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/all/yellow-gold-bracelet-material",
+      "url_to": "https://www.watchguynyc.com/collections/all/yellow-gold-bracelet-material",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-25"
+    },
+    {
+      "new_lost_date": "2026-11-25",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/color-blue/rolex-datejust-ii-41mm",
+      "url_to": "https://www.watchguynyc.com/collections/color-blue/rolex-datejust-ii-41mm",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-25"
+    },
+    {
+      "new_lost_date": "2026-11-25",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/custom-diamonds-bezels/color-blue",
+      "url_to": "https://www.watchguynyc.com/collections/custom-diamonds-bezels/color-blue",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-25"
+    },
+    {
+      "new_lost_date": "2026-11-25",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/color-pearl/rolex-datejust-ii-41mm",
+      "url_to": "https://www.watchguynyc.com/collections/color-pearl/rolex-datejust-ii-41mm",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-25"
+    },
+    {
+      "new_lost_date": "2026-11-25",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/color-white/rolex-datejust-ii-41mm",
+      "url_to": "https://www.watchguynyc.com/collections/color-white/rolex-datejust-ii-41mm",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-25"
+    },
+    {
+      "new_lost_date": "2026-11-25",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/watch/rolex-oyster-perpetual-31mm",
+      "url_to": "https://www.watchguynyc.com/collections/watch/rolex-oyster-perpetual-31mm",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-25"
+    },
+    {
+      "new_lost_date": "2026-11-25",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/vendors?constraint=mens&q=Panerai",
+      "url_to": "https://www.watchguynyc.com/collections/vendors?q=panerai&constraint=mens",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-25"
+    },
+    {
+      "new_lost_date": "2026-11-25",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/watch/a-lange-sohne-grand-lange-1",
+      "url_to": "https://www.watchguynyc.com/collections/watch/a-lange-sohne-grand-lange-1",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-25"
+    },
+    {
+      "new_lost_date": "2026-11-24",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/products/cartier-33-ballon-bleu-ss-wsbb0068",
+      "url_to": "https://www.watchguynyc.com/products/cartier-33-ballon-bleu-ss-wsbb0068",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-24"
+    },
+    {
+      "new_lost_date": "2026-11-24",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/a-lange-sohne/a-lange-sohne-1815",
+      "url_to": "https://www.watchguynyc.com/collections/a-lange-sohne/a-lange-sohne-1815",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-24"
+    },
+    {
+      "new_lost_date": "2026-11-24",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/products/panerai-luminor-blue-dial-pam01393",
+      "url_to": "https://www.watchguynyc.com/products/panerai-luminor-blue-dial-pam01393",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-24"
+    },
+    {
+      "new_lost_date": "2026-11-24",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/new-arrivals/rolex-day-date-40mm",
+      "url_to": "https://www.watchguynyc.com/collections/new-arrivals/rolex-day-date-40mm",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-24"
+    },
+    {
+      "new_lost_date": "2026-11-24",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/new-arrivals/color-paved-diamond",
+      "url_to": "https://www.watchguynyc.com/collections/new-arrivals/color-paved-diamond",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-24"
+    },
+    {
+      "new_lost_date": "2026-11-24",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/mens/a-lange-sohne-grand-lange-1",
+      "url_to": "https://www.watchguynyc.com/collections/mens/a-lange-sohne-grand-lange-1",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-24"
+    },
+    {
+      "new_lost_date": "2026-11-24",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/products/chanel-j12-quartz-33mm-watch-h6346",
+      "url_to": "https://www.watchguynyc.com/products/chanel-j12-quartz-33mm-watch-h6346",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-24"
+    },
+    {
+      "new_lost_date": "2026-11-24",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/color-diamond/rolex-pearlmaster",
+      "url_to": "https://www.watchguynyc.com/collections/color-diamond/rolex-pearlmaster",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-24"
+    },
+    {
+      "new_lost_date": "2026-11-24",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/vendors?constraint=rolex&q=Rolex",
+      "url_to": "https://www.watchguynyc.com/collections/vendors?q=rolex&constraint=rolex",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-24"
+    },
+    {
+      "new_lost_date": "2026-11-23",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/products/breitling-colt-33-a7738811-bd46",
+      "url_to": "https://www.watchguynyc.com/products/breitling-colt-33-a7738811-bd46",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-23"
+    },
+    {
+      "new_lost_date": "2026-11-23",
+      "new_lost_type": "new",
+      "url_from": "https://watchguyny.myshopify.com/collections/unworn/a-lange-sohne-datograph",
+      "url_to": "https://www.watchguynyc.com/collections/unworn/a-lange-sohne-datograph",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 26,
+      "first_seen": "2026-11-23"
+    }
+  ],
+  "dateRange": {
+    "from": "2026-11-23",
+    "to": "2026-11-30"
+  },
+  "errors": []
+}
