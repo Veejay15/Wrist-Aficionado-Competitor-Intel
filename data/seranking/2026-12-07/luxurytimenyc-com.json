@@ -1,0 +1,2224 @@
+{
+  "fetchedAt": "2026-12-07T22:22:33.530Z",
+  "competitorId": "luxurytimenyc-com",
+  "domain": "https://luxurytimenyc.com/",
+  "topKeywords": [
+    {
+      "block_type": null,
+      "block_position": 12,
+      "keyword": "rolex watches",
+      "position": 12,
+      "prev_pos": 12,
+      "volume": 165000,
+      "cpc": 1.07,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/rolex",
+      "difficulty": 72,
+      "total_sites": null,
+      "traffic": 2116,
+      "traffic_percent": 8.33,
+      "price": 2264.12,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 2,
+      "keyword": "luxury watches for men",
+      "position": 2,
+      "prev_pos": 2,
+      "volume": 33100,
+      "cpc": 0.87,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/luxury-watches-for-men",
+      "difficulty": 65,
+      "total_sites": null,
+      "traffic": 1781,
+      "traffic_percent": 7.01,
+      "price": 1549.47,
+      "serp_features": [
+        "reviews",
+        "video",
+        "people_also_ask",
+        "images",
+        "bads",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 20,
+      "keyword": "luxury watches",
+      "position": 19,
+      "prev_pos": 19,
+      "volume": 201000,
+      "cpc": 0.8,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/",
+      "difficulty": 66,
+      "total_sites": null,
+      "traffic": 1138,
+      "traffic_percent": 4.48,
+      "price": 910.4,
+      "serp_features": [
+        "reviews",
+        "video",
+        "people_also_ask",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 8,
+      "keyword": "rolex near me",
+      "position": 8,
+      "prev_pos": 8,
+      "volume": 40500,
+      "cpc": 0.76,
+      "competition": 0.51,
+      "url": "https://luxurytimenyc.com/collections/rolex",
+      "difficulty": 61,
+      "total_sites": null,
+      "traffic": 398,
+      "traffic_percent": 1.57,
+      "price": 302.48,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "C"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 11,
+      "keyword": "watch store near me",
+      "position": 10,
+      "prev_pos": 10,
+      "volume": 49500,
+      "cpc": 0.83,
+      "competition": 0.95,
+      "url": "https://luxurytimenyc.com/",
+      "difficulty": 61,
+      "total_sites": null,
+      "traffic": 393,
+      "traffic_percent": 1.55,
+      "price": 326.19,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "C"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 17,
+      "keyword": "richard mille watch",
+      "position": 17,
+      "prev_pos": 17,
+      "volume": 110000,
+      "cpc": 0.05,
+      "competition": 0.98,
+      "url": "https://luxurytimenyc.com/collections/richard-mille",
+      "difficulty": 77,
+      "total_sites": null,
+      "traffic": 366,
+      "traffic_percent": 1.44,
+      "price": 18.3,
+      "serp_features": [
+        "reviews",
+        "sitelinks",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I",
+        "N"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 27,
+      "keyword": "rolex datejust",
+      "position": 27,
+      "prev_pos": 27,
+      "volume": 60500,
+      "cpc": 1.07,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/datejust",
+      "difficulty": 83,
+      "total_sites": null,
+      "traffic": 359,
+      "traffic_percent": 1.41,
+      "price": 384.13,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "bads",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 5,
+      "keyword": "luxury watch brands",
+      "position": 5,
+      "prev_pos": 5,
+      "volume": 27100,
+      "cpc": 0.95,
+      "competition": 0.95,
+      "url": "https://luxurytimenyc.com/collections/luxury-watches-for-men",
+      "difficulty": 68,
+      "total_sites": null,
+      "traffic": 343,
+      "traffic_percent": 1.35,
+      "price": 325.85,
+      "serp_features": [
+        "reviews",
+        "people_also_ask",
+        "sge",
+        "related_searches",
+        "image_in_block"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 17,
+      "keyword": "luxury watch",
+      "position": 15,
+      "prev_pos": 15,
+      "volume": 301000,
+      "cpc": 0.8,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/luxury-watches-for-men",
+      "difficulty": 71,
+      "total_sites": null,
+      "traffic": 272,
+      "traffic_percent": 1.07,
+      "price": 217.6,
+      "serp_features": [
+        "reviews",
+        "video",
+        "people_also_ask",
+        "images",
+        "find_results_on",
+        "sge",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 16,
+      "keyword": "rolex watches for sale",
+      "position": 16,
+      "prev_pos": 16,
+      "volume": 20100,
+      "cpc": 0.22,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/rolex",
+      "difficulty": 67,
+      "total_sites": null,
+      "traffic": 262,
+      "traffic_percent": 1.03,
+      "price": 57.64,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 2,
+      "keyword": "datejust 41",
+      "position": 2,
+      "prev_pos": 2,
+      "volume": 4400,
+      "cpc": 0.94,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/datejust/41-mm",
+      "difficulty": 49,
+      "total_sites": null,
+      "traffic": 222,
+      "traffic_percent": 0.87,
+      "price": 208.68,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "knowledge_graph",
+        "related_searches",
+        "places_sites_products"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 10,
+      "keyword": "richard mille",
+      "position": 10,
+      "prev_pos": 10,
+      "volume": 110000,
+      "cpc": 0.1,
+      "competition": 0.91,
+      "url": "https://luxurytimenyc.com/collections/richard-mille",
+      "difficulty": 81,
+      "total_sites": null,
+      "traffic": 201,
+      "traffic_percent": 0.79,
+      "price": 20.1,
+      "serp_features": [
+        "reviews",
+        "sitelinks",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I",
+        "N"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 2,
+      "keyword": "rolex blue",
+      "position": 2,
+      "prev_pos": 2,
+      "volume": 5400,
+      "cpc": 1.54,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/rolex/blue",
+      "difficulty": 53,
+      "total_sites": null,
+      "traffic": 201,
+      "traffic_percent": 0.79,
+      "price": 309.54,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "C"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 12,
+      "keyword": "rolex gmt",
+      "position": 12,
+      "prev_pos": 12,
+      "volume": 18100,
+      "cpc": 1.07,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/gmt-master-ii",
+      "difficulty": 75,
+      "total_sites": null,
+      "traffic": 186,
+      "traffic_percent": 0.73,
+      "price": 199.02,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 9,
+      "keyword": "rolex presidential",
+      "position": 9,
+      "prev_pos": 9,
+      "volume": 40500,
+      "cpc": 1.07,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/day-date/president-bracelet",
+      "difficulty": 64,
+      "total_sites": null,
+      "traffic": 173,
+      "traffic_percent": 0.68,
+      "price": 185.11,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "sge",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 2,
+      "keyword": "blue rolex",
+      "position": 2,
+      "prev_pos": 2,
+      "volume": 4400,
+      "cpc": 1.54,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/rolex/blue",
+      "difficulty": 54,
+      "total_sites": null,
+      "traffic": 164,
+      "traffic_percent": 0.65,
+      "price": 252.56,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "find_results_on",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 20,
+      "keyword": "audemars piguet royal oak",
+      "position": 20,
+      "prev_pos": 20,
+      "volume": 10800,
+      "cpc": 0.79,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/audemars-piguet/royal-oak",
+      "difficulty": 83,
+      "total_sites": null,
+      "traffic": 157,
+      "traffic_percent": 0.62,
+      "price": 124.03,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "twitter",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 2,
+      "keyword": "watch expensive",
+      "position": 1,
+      "prev_pos": 1,
+      "volume": 4400,
+      "cpc": 0.82,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/luxury-watches-for-men",
+      "difficulty": 57,
+      "total_sites": null,
+      "traffic": 157,
+      "traffic_percent": 0.62,
+      "price": 128.74,
+      "serp_features": [
+        "reviews",
+        "video",
+        "people_also_ask",
+        "images",
+        "sge",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 13,
+      "keyword": "presidential rolex",
+      "position": 13,
+      "prev_pos": 13,
+      "volume": 27800,
+      "cpc": 1.07,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/day-date/president-bracelet",
+      "difficulty": 65,
+      "total_sites": null,
+      "traffic": 138,
+      "traffic_percent": 0.54,
+      "price": 147.66,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "sge",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 17,
+      "keyword": "rolex for sale",
+      "position": 17,
+      "prev_pos": 17,
+      "volume": 20100,
+      "cpc": 0.16,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/rolex",
+      "difficulty": 63,
+      "total_sites": null,
+      "traffic": 135,
+      "traffic_percent": 0.53,
+      "price": 21.6,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "T"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 5,
+      "keyword": "watch stores near me",
+      "position": 3,
+      "prev_pos": 3,
+      "volume": 14800,
+      "cpc": 0.83,
+      "competition": 0.95,
+      "url": "https://luxurytimenyc.com/",
+      "difficulty": 57,
+      "total_sites": null,
+      "traffic": 135,
+      "traffic_percent": 0.53,
+      "price": 112.05,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "people_also_ask",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "C"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 25,
+      "keyword": "rolex for men",
+      "position": 24,
+      "prev_pos": 24,
+      "volume": 90500,
+      "cpc": 1.07,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/rolex",
+      "difficulty": 74,
+      "total_sites": null,
+      "traffic": 132,
+      "traffic_percent": 0.52,
+      "price": 141.24,
+      "serp_features": [
+        "reviews",
+        "video",
+        "people_also_ask",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 1,
+      "keyword": "rolex datejust jubilee",
+      "position": 1,
+      "prev_pos": 1,
+      "volume": 880,
+      "cpc": 0.46,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/datejust/jubilee-bracelet",
+      "difficulty": 11,
+      "total_sites": null,
+      "traffic": 119,
+      "traffic_percent": 0.47,
+      "price": 54.74,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "images",
+        "related_searches",
+        "places_sites_products"
+      ],
+      "intents": [
+        "L",
+        "C"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 9,
+      "keyword": "watch near me",
+      "position": 8,
+      "prev_pos": 8,
+      "volume": 14800,
+      "cpc": 0.43,
+      "competition": 0.93,
+      "url": "https://luxurytimenyc.com/",
+      "difficulty": 65,
+      "total_sites": null,
+      "traffic": 113,
+      "traffic_percent": 0.44,
+      "price": 48.59,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "C"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 4,
+      "keyword": "mechanical watches",
+      "position": 4,
+      "prev_pos": 4,
+      "volume": 4400,
+      "cpc": 0.26,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/mechanical-watches",
+      "difficulty": 55,
+      "total_sites": null,
+      "traffic": 110,
+      "traffic_percent": 0.43,
+      "price": 28.6,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "sge",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 6,
+      "keyword": "watch shop",
+      "position": 5,
+      "prev_pos": 5,
+      "volume": 8000,
+      "cpc": 0.44,
+      "competition": 0.62,
+      "url": "https://luxurytimenyc.com/",
+      "difficulty": 46,
+      "total_sites": null,
+      "traffic": 101,
+      "traffic_percent": 0.4,
+      "price": 44.44,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "T"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 4,
+      "keyword": "buy rolex",
+      "position": 4,
+      "prev_pos": 4,
+      "volume": 3200,
+      "cpc": 0.86,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/rolex",
+      "difficulty": 52,
+      "total_sites": null,
+      "traffic": 97,
+      "traffic_percent": 0.38,
+      "price": 83.42,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "T"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 2,
+      "keyword": "rolex blue dial",
+      "position": 2,
+      "prev_pos": 2,
+      "volume": 1500,
+      "cpc": 1.5,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/rolex/blue",
+      "difficulty": 55,
+      "total_sites": null,
+      "traffic": 97,
+      "traffic_percent": 0.38,
+      "price": 145.5,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 21,
+      "keyword": "rolex submariner watch",
+      "position": 20,
+      "prev_pos": 20,
+      "volume": 19100,
+      "cpc": 1.07,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/submariner",
+      "difficulty": 67,
+      "total_sites": null,
+      "traffic": 97,
+      "traffic_percent": 0.38,
+      "price": 103.79,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "find_results_on",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 11,
+      "keyword": "rolex president",
+      "position": 11,
+      "prev_pos": 11,
+      "volume": 18100,
+      "cpc": 1.07,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/day-date/president-bracelet",
+      "difficulty": 67,
+      "total_sites": null,
+      "traffic": 94,
+      "traffic_percent": 0.37,
+      "price": 100.58,
+      "serp_features": [
+        "reviews",
+        "video",
+        "people_also_ask",
+        "images",
+        "sge",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": "gmb",
+      "block_position": 78,
+      "keyword": "luxury time watches",
+      "position": 77,
+      "prev_pos": 77,
+      "volume": 590,
+      "cpc": 0.86,
+      "competition": 1,
+      "url": "http://www.luxurytimenyc.com/",
+      "difficulty": 15,
+      "total_sites": null,
+      "traffic": 90,
+      "traffic_percent": 0.35,
+      "price": 77.4,
+      "serp_features": [
+        "reviews",
+        "sitelinks",
+        "video",
+        "people_also_ask",
+        "images",
+        "gmb",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "N"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 5,
+      "keyword": "daytona watch",
+      "position": 5,
+      "prev_pos": 5,
+      "volume": 6600,
+      "cpc": 1.07,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/daytona",
+      "difficulty": 54,
+      "total_sites": null,
+      "traffic": 89,
+      "traffic_percent": 0.35,
+      "price": 95.23,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "bads",
+        "twitter",
+        "sge",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 6,
+      "keyword": "rolex datejust 41",
+      "position": 6,
+      "prev_pos": 6,
+      "volume": 12100,
+      "cpc": 0.66,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/datejust/41-mm",
+      "difficulty": 70,
+      "total_sites": null,
+      "traffic": 88,
+      "traffic_percent": 0.35,
+      "price": 58.08,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "knowledge_graph",
+        "related_searches",
+        "places_sites_products"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 11,
+      "keyword": "watches near me",
+      "position": 9,
+      "prev_pos": 9,
+      "volume": 22400,
+      "cpc": 0.42,
+      "competition": 0.97,
+      "url": "https://luxurytimenyc.com/",
+      "difficulty": 59,
+      "total_sites": null,
+      "traffic": 87,
+      "traffic_percent": 0.34,
+      "price": 36.54,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "people_also_ask",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "C"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 26,
+      "keyword": "rolex yachtmaster",
+      "position": 25,
+      "prev_pos": 25,
+      "volume": 22400,
+      "cpc": 1.07,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/yacht-master",
+      "difficulty": 77,
+      "total_sites": null,
+      "traffic": 86,
+      "traffic_percent": 0.34,
+      "price": 92.02,
+      "serp_features": [
+        "reviews",
+        "video",
+        "people_also_ask",
+        "images",
+        "bads",
+        "related_searches",
+        "places_sites_products"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 20,
+      "keyword": "aquanaut",
+      "position": 20,
+      "prev_pos": 20,
+      "volume": 12100,
+      "cpc": 0.4,
+      "competition": 0.67,
+      "url": "https://luxurytimenyc.com/collections/aquanaut/ladies",
+      "difficulty": 72,
+      "total_sites": null,
+      "traffic": 85,
+      "traffic_percent": 0.33,
+      "price": 34,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 4,
+      "keyword": "buy a rolex",
+      "position": 4,
+      "prev_pos": 4,
+      "volume": 2900,
+      "cpc": 0.86,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/rolex",
+      "difficulty": 52,
+      "total_sites": null,
+      "traffic": 84,
+      "traffic_percent": 0.33,
+      "price": 72.24,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "images",
+        "sge",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "T"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 14,
+      "keyword": "rolex gmt master",
+      "position": 14,
+      "prev_pos": 14,
+      "volume": 6600,
+      "cpc": 1.07,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/gmt-master-ii",
+      "difficulty": 58,
+      "total_sites": null,
+      "traffic": 80,
+      "traffic_percent": 0.31,
+      "price": 85.6,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 5,
+      "keyword": "mens luxury watches",
+      "position": 4,
+      "prev_pos": 4,
+      "volume": 20100,
+      "cpc": 0.87,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/luxury-watches-for-men",
+      "difficulty": 66,
+      "total_sites": null,
+      "traffic": 79,
+      "traffic_percent": 0.31,
+      "price": 68.73,
+      "serp_features": [
+        "reviews",
+        "video",
+        "people_also_ask",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 9,
+      "keyword": "rolex submariner black",
+      "position": 9,
+      "prev_pos": 9,
+      "volume": 8000,
+      "cpc": 0.28,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/submariner",
+      "difficulty": 49,
+      "total_sites": null,
+      "traffic": 78,
+      "traffic_percent": 0.31,
+      "price": 21.84,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 18,
+      "keyword": "omega speedmaster",
+      "position": 17,
+      "prev_pos": 17,
+      "volume": 96200,
+      "cpc": 0.06,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/omega-speedmaster",
+      "difficulty": 80,
+      "total_sites": null,
+      "traffic": 76,
+      "traffic_percent": 0.3,
+      "price": 4.56,
+      "serp_features": [
+        "reviews",
+        "sitelinks",
+        "video",
+        "people_also_ask",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I",
+        "N"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 7,
+      "keyword": "mechanical watch",
+      "position": 6,
+      "prev_pos": 6,
+      "volume": 9900,
+      "cpc": 0.26,
+      "competition": 0.97,
+      "url": "https://luxurytimenyc.com/collections/mechanical-watches",
+      "difficulty": 60,
+      "total_sites": null,
+      "traffic": 75,
+      "traffic_percent": 0.3,
+      "price": 19.5,
+      "serp_features": [
+        "reviews",
+        "video",
+        "people_also_ask",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 28,
+      "keyword": "patek watch",
+      "position": 28,
+      "prev_pos": 28,
+      "volume": 19100,
+      "cpc": 0.29,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/patek-philippe",
+      "difficulty": 77,
+      "total_sites": null,
+      "traffic": 75,
+      "traffic_percent": 0.3,
+      "price": 21.75,
+      "serp_features": [
+        "reviews",
+        "sitelinks",
+        "video",
+        "images",
+        "knowledge_graph",
+        "related_searches"
+      ],
+      "intents": [
+        "I",
+        "N"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 26,
+      "keyword": "datejust rolex",
+      "position": 25,
+      "prev_pos": 25,
+      "volume": 18100,
+      "cpc": 1.07,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/datejust",
+      "difficulty": 79,
+      "total_sites": null,
+      "traffic": 74,
+      "traffic_percent": 0.29,
+      "price": 79.18,
+      "serp_features": [
+        "reviews",
+        "video",
+        "people_also_ask",
+        "images",
+        "related_searches",
+        "image_in_block"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 1,
+      "keyword": "datejust jubilee",
+      "position": 1,
+      "prev_pos": 1,
+      "volume": 660,
+      "cpc": 0.3,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/datejust/jubilee-bracelet",
+      "difficulty": 5,
+      "total_sites": null,
+      "traffic": 71,
+      "traffic_percent": 0.28,
+      "price": 21.3,
+      "serp_features": [
+        "reviews",
+        "video",
+        "people_also_ask",
+        "images",
+        "find_results_on",
+        "related_searches",
+        "places_sites_products"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 17,
+      "keyword": "rose gold rolex",
+      "position": 17,
+      "prev_pos": 17,
+      "volume": 9900,
+      "cpc": 1.07,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/rose-gold-two-tone",
+      "difficulty": 55,
+      "total_sites": null,
+      "traffic": 71,
+      "traffic_percent": 0.28,
+      "price": 75.97,
+      "serp_features": [
+        "reviews",
+        "video",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 1,
+      "keyword": "patek blue dial",
+      "position": 1,
+      "prev_pos": 1,
+      "volume": 480,
+      "cpc": 0.72,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/patek-philippe/blue",
+      "difficulty": 21,
+      "total_sites": null,
+      "traffic": 68,
+      "traffic_percent": 0.27,
+      "price": 48.96,
+      "serp_features": [
+        "reviews",
+        "video",
+        "people_also_ask",
+        "images",
+        "find_results_on",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 2,
+      "keyword": "best luxury watches",
+      "position": 2,
+      "prev_pos": 2,
+      "volume": 1500,
+      "cpc": 0.14,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/luxury-watches-for-men",
+      "difficulty": 65,
+      "total_sites": null,
+      "traffic": 64,
+      "traffic_percent": 0.25,
+      "price": 8.96,
+      "serp_features": [
+        "reviews",
+        "video",
+        "people_also_ask",
+        "images",
+        "sge",
+        "related_searches"
+      ],
+      "intents": [
+        "I"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 26,
+      "keyword": "omega seamaster",
+      "position": 25,
+      "prev_pos": 25,
+      "volume": 74000,
+      "cpc": 0.02,
+      "competition": 1,
+      "url": "https://luxurytimenyc.com/collections/seamaster",
+      "difficulty": 88,
+      "total_sites": null,
+      "traffic": 64,
+      "traffic_percent": 0.25,
+      "price": 1.28,
+      "serp_features": [
+        "reviews",
+        "sitelinks",
+        "video",
+        "people_also_ask",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "I",
+        "N"
+      ]
+    },
+    {
+      "block_type": null,
+      "block_position": 8,
+      "keyword": "rolex authorized dealer",
+      "position": 8,
+      "prev_pos": 8,
+      "volume": 6600,
+      "cpc": 1.41,
+      "competition": 0.86,
+      "url": "https://luxurytimenyc.com/collections/rolex",
+      "difficulty": 59,
+      "total_sites": null,
+      "traffic": 63,
+      "traffic_percent": 0.25,
+      "price": 88.83,
+      "serp_features": [
+        "local_pack",
+        "reviews",
+        "video",
+        "people_also_ask",
+        "images",
+        "related_searches"
+      ],
+      "intents": [
+        "L",
+        "T"
+      ]
+    }
+  ],
+  "backlinksSummary": {
+    "target": "luxurytimenyc.com",
+    "backlinks": 106144,
+    "refdomains": 2229,
+    "subnets": 1026,
+    "ips": 1633,
+    "nofollow_backlinks": 260,
+    "dofollow_backlinks": 105884,
+    "edu_backlinks": 602,
+    "gov_backlinks": 2,
+    "inlink_rank": 5,
+    "domain_inlink_rank": 32,
+    "from_home_page_backlinks": 0,
+    "dofollow_from_home_page_backlinks": 0,
+    "text_backlinks": 544,
+    "dofollow_refdomains": 2047,
+    "from_home_page_refdomains": 0,
+    "edu_refdomains": 9,
+    "gov_refdomains": 2,
+    "anchors": 52082,
+    "dofollow_anchors": 52074,
+    "pages_with_backlinks": 3491,
+    "top_anchors_by_backlinks": [
+      {
+        "anchor": "100 Authentic Audemars Piguet Watches Luxury Time NYC",
+        "backlinks": 1226
+      },
+      {
+        "anchor": "Audemars Piguet 50th Anniversary Watches",
+        "backlinks": 809
+      },
+      {
+        "anchor": "Audemars Piguet 50TH Anniversary Watches Luxury Time NYC",
+        "backlinks": 679
+      },
+      {
+        "anchor": "Audemars Piguet Royal Oak Selfwinding Luxury Time NYC",
+        "backlinks": 557
+      }
+    ],
+    "top_anchors_by_refdomains": [
+      {
+        "anchor": "100 Authentic Audemars Piguet Watches Luxury Time NYC",
+        "refdomains": 162
+      },
+      {
+        "anchor": "Expert Backlink Building Services to Grow luxurytimenyc.com Website Rankings",
+        "refdomains": 155
+      },
+      {
+        "anchor": "Audemars Piguet Royal Oak Selfwinding Luxury Time NYC",
+        "refdomains": 120
+      },
+      {
+        "anchor": "Audemars Piguet 50TH Anniversary Watches Luxury Time NYC",
+        "refdomains": 108
+      },
+      {
+        "anchor": "Audemars Piguet Royal Oak Offshore Luxury Time NYC",
+        "refdomains": 106
+      },
+      {
+        "anchor": "Audemars Piguet Royal Oak Quartz Luxury Time NYC",
+        "refdomains": 94
+      },
+      {
+        "anchor": "Audemars Piguet Royal Oak Chronograph Luxury Time NYC",
+        "refdomains": 88
+      },
+      {
+        "anchor": "Audemars Piguet Royal Oak Offshore Diver Luxury Time NYC",
+        "refdomains": 85
+      },
+      {
+        "anchor": "BLACK SEO LINKS, BACKLINKS, MASS BACKLINKING – TELEGRAM @SEO_LINKK",
+        "refdomains": 79
+      },
+      {
+        "anchor": "Rolex Watches For Men Women In USA 100 Authentic Luxury Time NYC",
+        "refdomains": 79
+      }
+    ],
+    "top_pages_by_backlinks": [
+      {
+        "url": "https://luxurytimenyc.com/cdn/shop/collections/audemars-piguet-497072.jpg",
+        "backlinks": 4082
+      },
+      {
+        "url": "https://luxurytimenyc.com/cdn/shop/products/audemars-piguet-royal-oak-selfwinding-watch-41mm-stainless-steel-black-dial-calibre-3120-black-dial-41mm-15400stoo1220st01-255259_350x.jpg",
+        "backlinks": 2978
+      },
+      {
+        "url": "https://luxurytimenyc.com/cdn/shop/products/audemars-piguet-royal-oak-selfwinding-watch-blue-dial-37mm-15450stoo1256st03-764933_400x400.jpg",
+        "backlinks": 2523
+      },
+      {
+        "url": "https://luxurytimenyc.com/cdn/shop/products/audemars-piguet-royal-oak-offshore-diver-chronograph-limited-edition-of-400-watch-blue-dial-42mm-26703stooa027ca01-686709_350x.jpg",
+        "backlinks": 1250
+      },
+      {
+        "url": "https://luxurytimenyc.com/cdn/shop/products/audemars-piguet-royal-oak-quartz-watch-blue-dial-33mm-67651orzz1261or02-804131_350x.jpg",
+        "backlinks": 1151
+      },
+      {
+        "url": "http://luxurytimenyc.com/cdn/shop/products/audemars-piguet-royal-oak-offshore-diver-watch-black-dial-42mm-15710stooa002ca01-263201_1200x1200.jpg",
+        "backlinks": 1120
+      },
+      {
+        "url": "https://luxurytimenyc.com/cdn/shop/products/audemars-piguet-ladies-collection-royal-oak-quartz-watch-silver-dial-33mm-67651stzz1261st01-237474_350x.jpg",
+        "backlinks": 1050
+      },
+      {
+        "url": "https://luxurytimenyc.com/cdn/shop/collections/rolex-247780.jpg",
+        "backlinks": 960
+      },
+      {
+        "url": "https://luxurytimenyc.com/cdn/shop/products/audemars-piguet-royal-oak-offshore-diver-chronograph-watch-green-dial-42mm-26703stooa038ca01-600796_350x.jpg",
+        "backlinks": 931
+      },
+      {
+        "url": "https://luxurytimenyc.com/cdn/shop/products/audemars-piguet-royal-oak-selfwinding-chronograph-rose-gold-41mm-white-dial-26240oroo1320or03-663938_1000x.jpg",
+        "backlinks": 920
+      }
+    ],
+    "top_pages_by_refdomains": [
+      {
+        "url": "https://luxurytimenyc.com/cdn/shop/collections/audemars-piguet-497072.jpg",
+        "refdomains": 608
+      },
+      {
+        "url": "https://luxurytimenyc.com/cdn/shop/products/audemars-piguet-royal-oak-selfwinding-watch-blue-dial-37mm-15450stoo1256st03-764933_400x400.jpg",
+        "refdomains": 463
+      },
+      {
+        "url": "https://luxurytimenyc.com/cdn/shop/collections/rolex-247780.jpg",
+        "refdomains": 429
+      },
+      {
+        "url": "https://luxurytimenyc.com/cdn/shop/products/audemars-piguet-royal-oak-selfwinding-watch-41mm-stainless-steel-black-dial-calibre-3120-black-dial-41mm-15400stoo1220st01-255259_350x.jpg",
+        "refdomains": 360
+      },
+      {
+        "url": "https://luxurytimenyc.com/",
+        "refdomains": 287
+      },
+      {
+        "url": "https://luxurytimenyc.com/cdn/shop/products/audemars-piguet-royal-oak-offshore-diver-special-edition-watch-orange-dial-42mm-15710stooa070ca01-288623_350x.jpg",
+        "refdomains": 257
+      },
+      {
+        "url": "https://luxurytimenyc.com/cdn/shop/products/audemars-piguet-ladies-collection-royal-oak-quartz-watch-silver-dial-33mm-67651orzz1261or01-218426_400x400.jpg",
+        "refdomains": 246
+      },
+      {
+        "url": "https://luxurytimenyc.com/cdn/shop/products/audemars-piguet-royal-oak-offshore-diver-chronograph-limited-edition-of-400-watch-blue-dial-42mm-26703stooa027ca01-686709_350x.jpg",
+        "refdomains": 237
+      },
+      {
+        "url": "https://luxurytimenyc.com/cdn/shop/products/audemars-piguet-royal-oak-offshore-chronograph-watch-blue-dial-42mm-26470stooa027ca01-650137_400x400.jpg",
+        "refdomains": 232
+      },
+      {
+        "url": "https://luxurytimenyc.com/cdn/shop/products/audemars-piguet-royal-oak-quartz-watch-blue-dial-33mm-67651orzz1261or02-804131_350x.jpg",
+        "refdomains": 224
+      }
+    ],
+    "top_tlds": [
+      {
+        "tld": "com",
+        "count": 982
+      },
+      {
+        "tld": "org",
+        "count": 73
+      },
+      {
+        "tld": "net",
+        "count": 57
+      },
+      {
+        "tld": "com.br",
+        "count": 53
+      },
+      {
+        "tld": "shop",
+        "count": 44
+      },
+      {
+        "tld": "space",
+        "count": 35
+      },
+      {
+        "tld": "online",
+        "count": 34
+      },
+      {
+        "tld": "co.uk",
+        "count": 31
+      },
+      {
+        "tld": "store",
+        "count": 28
+      },
+      {
+        "tld": "in",
+        "count": 24
+      }
+    ],
+    "top_countries": [
+      {
+        "country": "us",
+        "count": 1113
+      },
+      {
+        "country": "de",
+        "count": 119
+      },
+      {
+        "country": "co",
+        "count": 105
+      },
+      {
+        "country": "fr",
+        "count": 79
+      },
+      {
+        "country": "gb",
+        "count": 47
+      },
+      {
+        "country": "fi",
+        "count": 34
+      },
+      {
+        "country": "ca",
+        "count": 33
+      },
+      {
+        "country": "ir",
+        "count": 33
+      },
+      {
+        "country": "nl",
+        "count": 32
+      },
+      {
+        "country": "ua",
+        "count": 26
+      }
+    ]
+  },
+  "newBacklinks": [
+    {
+      "new_lost_date": "2026-12-07",
+      "new_lost_type": "new",
+      "url_from": "https://luxury-time-nyc-inc.myshopify.com/collections/classic-watches",
+      "url_to": "https://luxurytimenyc.com/collections/classic-watches",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 1,
+      "first_seen": "2026-12-07"
+    },
+    {
+      "new_lost_date": "2026-12-07",
+      "new_lost_type": "new",
+      "url_from": "https://luxury-time-nyc-inc.myshopify.com/collections/grand-complications",
+      "url_to": "https://luxurytimenyc.com/collections/grand-complications",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 1,
+      "first_seen": "2026-12-07"
+    },
+    {
+      "new_lost_date": "2026-12-07",
+      "new_lost_type": "new",
+      "url_from": "https://luxury-time-nyc-inc.myshopify.com/collections/luxury-watches-for-women",
+      "url_to": "https://luxurytimenyc.com/collections/luxury-watches-for-women",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 1,
+      "first_seen": "2026-12-07"
+    },
+    {
+      "new_lost_date": "2026-12-07",
+      "new_lost_type": "new",
+      "url_from": "https://luxury-time-nyc-inc.myshopify.com/collections/audemars-piguet",
+      "url_to": "https://luxurytimenyc.com/collections/audemars-piguet",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 1,
+      "first_seen": "2026-12-07"
+    },
+    {
+      "new_lost_date": "2026-12-07",
+      "new_lost_type": "new",
+      "url_from": "https://luxury-time-nyc-inc.myshopify.com/collections/complications",
+      "url_to": "https://luxurytimenyc.com/collections/complications",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 1,
+      "first_seen": "2026-12-07"
+    },
+    {
+      "new_lost_date": "2026-12-07",
+      "new_lost_type": "new",
+      "url_from": "https://luxury-time-nyc-inc.myshopify.com/collections/explorer-ii",
+      "url_to": "https://luxurytimenyc.com/collections/explorer-ii",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 1,
+      "first_seen": "2026-12-07"
+    },
+    {
+      "new_lost_date": "2026-12-07",
+      "new_lost_type": "new",
+      "url_from": "https://luxury-time-nyc-inc.myshopify.com/collections/gmt-master-ii",
+      "url_to": "https://luxurytimenyc.com/collections/gmt-master-ii",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 1,
+      "first_seen": "2026-12-07"
+    },
+    {
+      "new_lost_date": "2026-12-07",
+      "new_lost_type": "new",
+      "url_from": "https://luxury-time-nyc-inc.myshopify.com/collections/gondolo",
+      "url_to": "https://luxurytimenyc.com/collections/gondolo",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 1,
+      "first_seen": "2026-12-07"
+    },
+    {
+      "new_lost_date": "2026-12-07",
+      "new_lost_type": "new",
+      "url_from": "https://luxury-time-nyc-inc.myshopify.com/collections/yacht-master",
+      "url_to": "https://luxurytimenyc.com/collections/yacht-master",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 1,
+      "first_seen": "2026-12-07"
+    },
+    {
+      "new_lost_date": "2026-12-07",
+      "new_lost_type": "new",
+      "url_from": "https://luxury-time-nyc-inc.myshopify.com/collections/big-bang",
+      "url_to": "https://luxurytimenyc.com/collections/big-bang",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 1,
+      "first_seen": "2026-12-07"
+    },
+    {
+      "new_lost_date": "2026-12-07",
+      "new_lost_type": "new",
+      "url_from": "https://luxury-time-nyc-inc.myshopify.com/collections/chronograph-watches",
+      "url_to": "https://luxurytimenyc.com/collections/chronograph-watches",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 1,
+      "first_seen": "2026-12-07"
+    },
+    {
+      "new_lost_date": "2026-12-07",
+      "new_lost_type": "new",
+      "url_from": "https://luxury-time-nyc-inc.myshopify.com/collections/omega",
+      "url_to": "https://luxurytimenyc.com/collections/omega",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 1,
+      "first_seen": "2026-12-07"
+    },
+    {
+      "new_lost_date": "2026-12-07",
+      "new_lost_type": "new",
+      "url_from": "https://luxury-time-nyc-inc.myshopify.com/collections/patek-philippe",
+      "url_to": "https://luxurytimenyc.com/collections/patek-philippe",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 1,
+      "first_seen": "2026-12-07"
+    },
+    {
+      "new_lost_date": "2026-12-07",
+      "new_lost_type": "new",
+      "url_from": "https://luxury-time-nyc-inc.myshopify.com/collections/rolex",
+      "url_to": "https://luxurytimenyc.com/collections/rolex",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 1,
+      "first_seen": "2026-12-07"
+    },
+    {
+      "new_lost_date": "2026-12-07",
+      "new_lost_type": "new",
+      "url_from": "https://luxury-time-nyc-inc.myshopify.com/collections/santos",
+      "url_to": "https://luxurytimenyc.com/collections/santos",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 1,
+      "first_seen": "2026-12-07"
+    },
+    {
+      "new_lost_date": "2026-12-06",
+      "new_lost_type": "new",
+      "url_from": "https://luxury-time-nyc-inc.myshopify.com/collections/mechanical-watches",
+      "url_to": "https://luxurytimenyc.com/collections/mechanical-watches",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 1,
+      "first_seen": "2026-12-06"
+    },
+    {
+      "new_lost_date": "2026-12-06",
+      "new_lost_type": "new",
+      "url_from": "https://luxury-time-nyc-inc.myshopify.com/collections/calendar",
+      "url_to": "https://luxurytimenyc.com/collections/calendar",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 1,
+      "first_seen": "2026-12-06"
+    },
+    {
+      "new_lost_date": "2026-12-06",
+      "new_lost_type": "new",
+      "url_from": "https://luxury-time-nyc-inc.myshopify.com/collections/calibre",
+      "url_to": "https://luxurytimenyc.com/collections/calibre",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 1,
+      "first_seen": "2026-12-06"
+    },
+    {
+      "new_lost_date": "2026-12-06",
+      "new_lost_type": "new",
+      "url_from": "https://www.lug2lug.org/watches/breitling--navitimer-b01-chronograph-41-41",
+      "url_to": "https://luxurytimenyc.com/products/breitling-navitimer-b01-chronograph-43-watch-steel-blue-dial-black-croco-strap-folding-buckle-ab0121211c1p3",
+      "title": "Breitling Navitimer B01 Chronograph (AB0127211B2P1): Specs & Price | lug2lug",
+      "anchor": "LTNYC Breitling Navitimer B01 Chronograph 43 Watch - Steel - Blue Dial - Black Croco Strap - Folding Buckle - AB0121211C1P3 $7,340 Luxury Time NYC",
+      "alt": null,
+      "link_type": "href",
+      "nofollow": true,
+      "image": true,
+      "image_source": "https://www.lug2lug.org/images/watches/sm/breitling--navitimer-b01-chronograph-41-41.png?v=1793058733383",
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 8,
+      "first_seen": "2026-12-06"
+    },
+    {
+      "new_lost_date": "2026-12-06",
+      "new_lost_type": "new",
+      "url_from": "https://luxury-time-nyc-inc.myshopify.com/collections/royal-oak-offshore",
+      "url_to": "https://luxurytimenyc.com/collections/royal-oak-offshore",
+      "title": null,
+      "anchor": null,
+      "alt": null,
+      "link_type": "redirect",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 1,
+      "first_seen": "2026-12-06"
+    },
+    {
+      "new_lost_date": "2026-12-06",
+      "new_lost_type": "new",
+      "url_from": "https://thewatchinfo.com/prices",
+      "url_to": "https://www.luxurytimenyc.com/products/f-p-journe-chronometre-souverain-40mm-18k-6n-gold-manual-winding-caliber-1304",
+      "title": "Compare Watch Prices, Dealer vs Auction | The Watch Info",
+      "anchor": "View ›",
+      "alt": null,
+      "link_type": "href",
+      "nofollow": true,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 3,
+      "first_seen": "2026-12-06"
+    },
+    {
+      "new_lost_date": "2026-12-06",
+      "new_lost_type": "new",
+      "url_from": "https://thewatchinfo.com/prices",
+      "url_to": "https://www.luxurytimenyc.com/products/richard-mille-automatic-chronograph-rose-gold-rm-11-03",
+      "title": "Compare Watch Prices, Dealer vs Auction | The Watch Info",
+      "anchor": "View ›",
+      "alt": null,
+      "link_type": "href",
+      "nofollow": true,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 3,
+      "first_seen": "2026-12-06"
+    },
+    {
+      "new_lost_date": "2026-12-06",
+      "new_lost_type": "new",
+      "url_from": "https://thewatchinfo.com/prices",
+      "url_to": "https://www.luxurytimenyc.com/products/richard-mille-automatic-flyback-chronograph-carbon-tpt-black-rm-11-03",
+      "title": "Compare Watch Prices, Dealer vs Auction | The Watch Info",
+      "anchor": "View ›",
+      "alt": null,
+      "link_type": "href",
+      "nofollow": true,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 3,
+      "first_seen": "2026-12-06"
+    },
+    {
+      "new_lost_date": "2026-12-06",
+      "new_lost_type": "new",
+      "url_from": "https://thewatchinfo.com/prices",
+      "url_to": "https://www.luxurytimenyc.com/products/richard-mille-automatic-flyback-chronograph-titanium-rm-11-03",
+      "title": "Compare Watch Prices, Dealer vs Auction | The Watch Info",
+      "anchor": "View ›",
+      "alt": null,
+      "link_type": "href",
+      "nofollow": true,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 3,
+      "first_seen": "2026-12-06"
+    },
+    {
+      "new_lost_date": "2026-12-06",
+      "new_lost_type": "new",
+      "url_from": "https://thewatchinfo.com/prices",
+      "url_to": "https://www.luxurytimenyc.com/products/richard-mille-automaic-winding-flyback-chronograph-titanium-rm-11-03-used",
+      "title": "Compare Watch Prices, Dealer vs Auction | The Watch Info",
+      "anchor": "View ›",
+      "alt": null,
+      "link_type": "href",
+      "nofollow": true,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 3,
+      "first_seen": "2026-12-06"
+    },
+    {
+      "new_lost_date": "2026-12-06",
+      "new_lost_type": "new",
+      "url_from": "https://thewatchinfo.com/prices",
+      "url_to": "https://www.luxurytimenyc.com/products/richard-mille-automatic-flyback-chronograph-le-mans-classic-carbon-ceramic-white-rm-11-03",
+      "title": "Compare Watch Prices, Dealer vs Auction | The Watch Info",
+      "anchor": "View ›",
+      "alt": null,
+      "link_type": "href",
+      "nofollow": true,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 3,
+      "first_seen": "2026-12-06"
+    },
+    {
+      "new_lost_date": "2026-12-06",
+      "new_lost_type": "new",
+      "url_from": "https://thewatchinfo.com/prices",
+      "url_to": "https://www.luxurytimenyc.com/products/richard-mille-automatic-flyback-chronograph-red-quartz-fq-tpt-carbon-rm-11-03",
+      "title": "Compare Watch Prices, Dealer vs Auction | The Watch Info",
+      "anchor": "View ›",
+      "alt": null,
+      "link_type": "href",
+      "nofollow": true,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 3,
+      "first_seen": "2026-12-06"
+    },
+    {
+      "new_lost_date": "2026-12-02",
+      "new_lost_type": "new",
+      "url_from": "https://www.jewelrystoredirectory.com/store/luxury-time-nyc-manhattan-new-york",
+      "url_to": "http://www.luxurytimenyc.com/",
+      "title": "Luxury Time NYC Reviews (4.7★) — Pricing, Hours & Guide (New York, NY) | Jewelry Store Directory",
+      "anchor": "luxurytimenyc.com &nearr;",
+      "alt": null,
+      "link_type": "href",
+      "nofollow": true,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 31,
+      "first_seen": "2026-12-02"
+    },
+    {
+      "new_lost_date": "2026-12-02",
+      "new_lost_type": "new",
+      "url_from": "https://www.jewelrystoredirectory.com/store/luxury-time-nyc-manhattan-new-york",
+      "url_to": "http://www.luxurytimenyc.com/",
+      "title": "Luxury Time NYC Reviews (4.7★) — Pricing, Hours & Guide (New York, NY) | Jewelry Store Directory",
+      "anchor": "🌐 Official Website",
+      "alt": null,
+      "link_type": "href",
+      "nofollow": true,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 31,
+      "first_seen": "2026-12-02"
+    },
+    {
+      "new_lost_date": "2026-12-02",
+      "new_lost_type": "new",
+      "url_from": "https://p.eurekster.com/?id=&apdiv=Submit&search=Omega%20Constellation%20Ladies",
+      "url_to": "https://luxurytimenyc.com/collections/omega-constellation?srsltid=AfmBOoqf_OB8Mp_KPQTecaqgXXgMYMk3plLNnCa5-LXF2Nkukg_wLfB6",
+      "title": "Eurekster",
+      "anchor": "100% Authentic Omega Constellation Watches",
+      "alt": null,
+      "link_type": "href",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 76,
+      "first_seen": "2026-12-02"
+    },
+    {
+      "new_lost_date": "2026-12-02",
+      "new_lost_type": "new",
+      "url_from": "https://p.eurekster.com/?id=&apdiv=Submit&search=Omega%20Constellation%20Ladies",
+      "url_to": "https://luxurytimenyc.com/collections/omega-constellation?srsltid=AfmBOoqf_OB8Mp_KPQTecaqgXXgMYMk3plLNnCa5-LXF2Nkukg_wLfB6",
+      "title": "Eurekster",
+      "anchor": "https://luxurytimenyc.com/collections/omega-constellation?srsltid=AfmBOoqf_OB8Mp_KPQTecaqgXXgMYMk3plLNnCa5-LXF2Nkukg_wLfB6",
+      "alt": null,
+      "link_type": "href",
+      "nofollow": false,
+      "image": false,
+      "image_source": null,
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 76,
+      "first_seen": "2026-12-02"
+    },
+    {
+      "new_lost_date": "2026-12-01",
+      "new_lost_type": "new",
+      "url_from": "https://www.lug2lug.org/watches/breitling--premier-b01-chronograph-42-42",
+      "url_to": "https://luxurytimenyc.com/products/breitling-premier-b01-chronograph-42-watch-stainless-steel-blue-dial-anthracite-calfskin-leather-strap-folding-buckle-ab0118221c1x3",
+      "title": "Breitling Premier B01 Chronograph 42 (AB0145171C1P2): Specs & Price | lug2lug",
+      "anchor": "LTNYC Breitling Premier B01 Chronograph 42 Watch - Stainless Steel - Blue Dial - Anthracite Calfskin Leather Strap - Folding Buckle - AB0118221C1X3 $6,765 Luxury Time NYC",
+      "alt": null,
+      "link_type": "href",
+      "nofollow": true,
+      "image": true,
+      "image_source": "https://www.lug2lug.org/images/watches/sm/breitling--premier-b01-chronograph-42-42.png?v=1790857581248",
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 8,
+      "first_seen": "2026-12-01"
+    },
+    {
+      "new_lost_date": "2026-12-01",
+      "new_lost_type": "new",
+      "url_from": "https://www.lug2lug.org/watches/breitling--premier-b01-chronograph-42-42",
+      "url_to": "https://luxurytimenyc.com/products/breitling-premier-b01-chronograph-42-watch-steel-blackeye-gray-dial-anthracite-nubuck-strap-folding-buckle-ab0118221b1x1",
+      "title": "Breitling Premier B01 Chronograph 42 (AB0145171C1P2): Specs & Price | lug2lug",
+      "anchor": "LTNYC Breitling Premier B01 Chronograph 42 Watch - Steel - Blackeye Gray Dial - Anthracite Nubuck Strap - Folding Buckle - AB0118221B1X1 $6,765 Luxury Time NYC",
+      "alt": null,
+      "link_type": "href",
+      "nofollow": true,
+      "image": true,
+      "image_source": "https://www.lug2lug.org/images/watches/sm/breitling--premier-b01-chronograph-42-42.png?v=1790857581248",
+      "redirect_chain": false,
+      "redirect_chain_urls": [],
+      "reason_lost": null,
+      "inlink_rank": 0,
+      "domain_inlink_rank": 8,
+      "first_seen": "2026-12-01"
+    }
+  ],
+  "dateRange": {
+    "from": "2026-11-30",
+    "to": "2026-12-07"
+  },
+  "errors": []
+}
